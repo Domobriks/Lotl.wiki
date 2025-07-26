@@ -61,9 +61,9 @@ Though less gifted in magic and longevity, Humans possessed ambition unmatched b
 As resources strained and ambitions grew, the balance of Eldara shifted.
 
 ### The Pact of Cinder and Iron
-In the late 9th century of the **Dawn Reckoning**, a series of crop failures in the Rhazari lands, combined with pressure from internal dissidents, forced the clans into desperation. The **High Flame-Khan Drexen Tal’Vorr** proposed an alliance with the Uzul’tok Orcs.
+In the middle of the 24th century of the **Dawn Reckoning**, a series of crop failures in the Rhazari lands, combined with pressure from internal dissidents, forced the clans into desperation. The **High Flame-Khan Drexen Tal’Vorr** proposed an alliance with the Uzul’tok Orcs.
 
-The resulting **Pact of Cinder and Iron** promised land and slaves to the Orcs, and access to sacred flame-altars for the Rhazari. Secret embassies were held in **Mol Karath**, and by the **year 917 DR**, preparations for invasion were complete.
+The resulting **Pact of Cinder and Iron** promised land and slaves to the Orcs, and access to sacred flame-altars for the Rhazari. Secret embassies were held in **Mol Karath**, and by the **year 2450 DR**, preparations for invasion were complete.
 
 Their goal: to claim the wetlands and waterways of the central plains, eliminating the Slimes and seizing Axolotl river-magic.
 
@@ -78,10 +78,10 @@ At the **Battle of T’halan Shoals**, Elven mages and Axolotl tide-callers unle
 
 Drexen Tal’Vorr was slain by Se’qan in single combat beneath the roots of a sunken temple. The Rhazari fell into chaos, and the Orcish forces withdrew.
 
-The **Treaty of the Shattered Shore** ended the war, but peace was thin. The Slimes never recovered. The Axolotls closed their borders for a century. And the Orcs blamed the Rhazari for their humiliation.
+The **Treaty of the Shattered Shore** ended the war, but peace was thin. The Slimes slowly recovered. The Axolotls tightened their borders for a century, for everyone except the slimes. In an effort to speed up their recovery, they formed a strong and fierce bond between them. The Orcs blamed the Rhazari for their humiliation, and were forever weary of dragonborns.
 
 
-# **III. The War of the Twin Thrones**
+# **III. The Kin Slayings**
 
 After the Treaty of the Shattered Shore, the world of Eldara entered a time not of peace, but of quiet resentment. The Rhazari Clans had fractured, the Slimes diminished, and the Axolotls withdrawn. Into this vacuum rose old grudges and new ambitions.
 
@@ -91,47 +91,32 @@ For centuries, the **Elves of Larethari** and **Silinar** had shared tenuous bon
 
 Yet the War of the Broken Wetlands had shattered this unity. The **Larethari**, led by **King Thalanar the Grey-Browed**, condemned the Silinar for involving Elvendom in the affairs of lesser races. He viewed Princess Althelya’s role in the war as reckless, and accused the Silinar of diluting their legacy through alliances.
 
-In **Year 1037 of the Dawn Reckoning**, King Thalanar ordered the withdrawal of his delegation from Eledh'renir, and established the **Throne of Enduring Flame** in **Il-Daeryn**, deep in the misted hills of the east. He declared that the true path of the Elves lay not in compromise, but in perfection — mastery of magic, eternal remembrance, and purity of purpose.
+In **Year 3599 of the Dawn Reckoning**, King Thalanar ordered the withdrawal of his delegation from Eledh'renir, and established the **Throne of Enduring Flame** in **Il-Daeryn**, deep in the misted hills of the east. He declared that the true path of the Elves lay not in compromise, but in perfection — mastery of magic, eternal remembrance, and purity of purpose.
 
 In response, **Queen Saelyra of Silinar** proclaimed the founding of the **Throne of the Sea-Star**, reaffirming her people's commitment to unity and guardianship of the younger races.
 
 Thus began the **War of the Twin Thrones**, not a war of open field but of art, influence, assassination, and sabotage. Spies poisoned tree-libraries; bard-assassins altered songs to turn memory into division; entire groves were magically erased from existence. It was said even the stars wept over Elvenkind.
 
+This period of war, named **the Elven Kin Slaying**, lasted a century, slowly fizzling away in the minds of the elven minds. While their ideologies still differ, today the elven kingdoms live side by side as partners instead of enemies.
+
 ### **The Rise of the Human Ambitions**
 
 As the Elves turned inward, **Humankind** surged forward.
 
-* In **Ardyn**, **King Hadrin** died childless. His death sparked the **Throne Debate of Solbar**, where noble families nearly tore the realm apart. In the end, **Lady Maerwyn Vellorin**, a distant cousin descended from a half-Elven line, was crowned Queen — the first woman to hold the throne alone. She instituted the **Law of the Rillstone**, curbing noble power and investing more authority in royal-appointed magistrates. Her reforms modernized Ardyn, and under her rule, cities grew, roads connected once-isolated hamlets, and the first mage colleges were established outside Elvendom.
+* In **Ardyn**, **King Hadrin** died childless. His death sparked the **Throne Debate of Solbar**, where noble families nearly tore the realm apart. In the end, **Lady Maerwyn Vellorin**, a distant cousin descended from a half-Elven line, was crowned Queen — the first woman to hold the throne alone. She instituted the **Law of the Rillstone**, curbing noble power and investing more authority in royal-appointed magistrates. Thus began the **Rillstone Renaissance**. Her reforms modernized Ardyn, and under her rule, cities grew, roads connected once-isolated hamlets, and the first mage colleges were established within the human kingdoms.
 
-* In **Kaelshar**, the **Council of Captains** began to fracture. Factions loyal to trade with the Orcish Gorhath Clans clashed with those seeking alliances with Axolotl and Dragonborn. A charismatic sailor-warrior named **Arro Kestil** staged a bloodless coup in **Port Umbrith**, forming the **Sable Compact** — a breakaway republic that declared Kaelshar “too stagnant to chart the future.” Skirmishes between the Compact and Kaelshar navy became common along the coast.
+* In **Kaelshar**, the **Council of Captains** began to fracture. Factions loyal to trade with the Orcish Gorhath Clans clashed with those seeking alliances with Axolotl and Dragonborn. A charismatic sailor-warrior named **Arro Kestil** staged a bloodless coup in **Port Umbrith**, forming the **Sable Compact** — a breakaway republic that declared Kaelshar “too stagnant to chart the future.” This was known as **the First Revolution of Man**. Skirmishes between the Compact and Kaelshar navy became common along the coast. In the year 3700 DR, the **Second Revolution of Man** began. Citizens rioted and toppled the two states to unify the kingdom once again, forming the kingdom of **Merrowynd**.
 
-### **The Varkaii and the Concord of the Coastlands**
+### **The Varkaii Expansion and the Tensions of Trade**
+In the year 3200 DR, Varkaii storm-lancers, seeing their cousins weakend by the war, descended upon the southern lowlands. Thus began **the Dragonborn Kin Slaying**. The Citadel of Kharet-Zhul was the first to fall — its obsidian towers cracked open by thunderstones hurled from sky-ships. The defenders called upon their flame-spirits, but the infernal pacts were severed — the old gods of ash did not answer.
 
-Ashamed of their Rhazari cousins’ ruinous war, the **Varkaii Dragonborn**, under the philosopher-king **Vaereth Stormtongue**, offered sanctuary to surviving Slimes and Axolotl refugees. He called for a new alliance — not of races, but of vision.
+The Varkaii made no distinction between warlord and priest, clan-mother or foundling. Entire bloodlines were erased. In Zar’Kharet, the Temple of Eternal Blaze was broken stone by morning; its hierophants impaled on lightning-forged spears.
 
-In **Year 1052**, the **Concord of the Coastlands** was signed between **Varkaii**, **Ardyn**, and a small faction of **Silinar loyalists**, joined by surviving **Gel'thamari** Slimes and Axolotl healers. It was both a defensive pact and a charter for shared learning, arcane development, and preservation of ancient knowledge. The capital of the Concord was established in **Talthenmere**, a city suspended over a cliff bay and powered by Varkaii storm-crystals and Axolotl water-currents.
+The Kin-Slaying ended as swiftly as it had begun. The Rhazari cities were dust and ruin, their flame-altars shattered. In the aftermath, the Varkaii proclaimed the Unification of Dragonkind, but no other lineage came to bend the knee. This "unity" allowed for electric and fire dragonborns
 
-The Larethari called this pact “a dilution of the eternal.” The Uzul’tok Orcs viewed it as a threat to the land-based trade networks they now dominated.
+The V’zhek remained silent, and the name of the Varkaii grew dark in their songs. Among the younger races, fear of Dragonborn wrath crept once more into legend. And though Vaereth’s reign stretched long, it was said that storms never again left the skies above Tel'Valmar — as though the heavens themselves mourned what dragon had done to dragon.
 
-### **The Gorhath Expansion and the Tensions of Trade**
+# **IV The Silent Era**
+For the next thousand years after the kingslayings, the Plane of the Living knew Peace. Kingdoms endured and no wars fought. Trade continued and cities prosperd, for all except the Orcs and Dragonborns. After the war they waged, most races denied trade with the two races. Limited diplomacy occurred between them. The only real trade partner of the Dragonborns were the Dwarves. They used the rich stone and glass withing Dragonborn territory to better their craft, and made Dwarven goods that much more desireable, but made them even more rare.
 
-The **Gorhath Clans**, a more moderate Orcish faction that had remained neutral in the earlier war, began to rise under the cunning leadership of **Warchief Gromvek Iron-Tongue**. He rejected the fire-blood rites of Uzul’tok and instead formed an economic alliance with the dwarves of **Khalm-Dur**, trading ore and beast-hide for weapons and tools.
-
-Gromvek seized the ruined marshlands once home to Gel’thamar and constructed **Dharn’kul**, a fortress-city built atop stone pillars rising from former Slime lands. This incensed both the surviving Slimes and the Concord. Tensions escalated when Kaelshari traders mysteriously vanished near Gorhath-controlled territory.
-
-Small skirmishes followed. Slimes loyal to the Concord retaliated by flooding Dharn’kul’s lower districts with redirected river tributaries, leading to what became known as the **Mire Reprisal**.
-
-The Orcs retaliated with the **Culling March**, devastating a border village and taking Axolotl captives. The Concord declared this a **Violation of the Delta Accords**, but open war was narrowly averted.
-
-### **The Twilight of the Old Balance**
-
-By the close of the 11th century DR, Eldara stood divided:
-
-* The **Elves** were sundered, and the **Eledh’renir** no more.
-* The **Humans** were ascendant but internally strained.
-* The **Dragonborn** were divided between the reformist **Varkaii**, the shattered **Rhazari**, and the reclusive **V’zhek**.
-* The **Slimes**, once nearly erased, were beginning to re-emerge as preservers of memory and magical innovation.
-* The **Axolotls**, embittered but still wise, remained cautious observers.
-* The **Dwarves**, ever neutral, had begun taking sides in trade, and thus — inadvertently — in war.
-
-And far beneath it all, in tombs left sealed since the First Settling, things began to stir.
+Other races continued to trade and live their lives, their ancestors proud they finally knew peace.
