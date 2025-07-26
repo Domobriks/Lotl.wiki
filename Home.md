@@ -1,3 +1,3 @@
-# Welcome to the Eterna wiki!
+# Welcome to the Eldara wiki!
 
-### This is Milan's Dungeons and Dragons campaign.
+### This is Mario's Dungeons and Dragons campaign.
