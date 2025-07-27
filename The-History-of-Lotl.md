@@ -58,7 +58,7 @@ Though less gifted in magic and longevity, Humans possessed ambition unmatched b
 
 
 # II. The Age of First Conflict
-As resources strained and ambitions grew, the balance of Eldara shifted.
+As resources strained and ambitions grew, the balance of Lotl shifted.
 
 ### The Pact of Cinder and Iron
 In the middle of the 24th century of the **Dawn Reckoning**, a series of crop failures in the Rhazari lands, combined with pressure from internal dissidents, forced the clans into desperation. The **High Flame-Khan Drexen Tal’Vorr** proposed an alliance with the Uzul’tok Orcs.
@@ -83,7 +83,7 @@ The **Treaty of the Shattered Shore** ended the war, but peace was thin. The Sli
 
 # **III. The Kin Slayings**
 
-After the Treaty of the Shattered Shore, the world of Eldara entered a time not of peace, but of quiet resentment. The Rhazari Clans had fractured, the Slimes diminished, and the Axolotls withdrawn. Into this vacuum rose old grudges and new ambitions.
+After the Treaty of the Shattered Shore, the world of Lotl entered a time not of peace, but of quiet resentment. The Rhazari Clans had fractured, the Slimes diminished, and the Axolotls withdrawn. Into this vacuum rose old grudges and new ambitions.
 
 ### **The Elven Schism: The Sundering of the Eledh’renir**
 
